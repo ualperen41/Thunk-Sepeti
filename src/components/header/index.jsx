@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom";
 import { ShoppingBasket, UtensilsCrossed } from "lucide-react";
+import { useSelector } from "react-redux";
 const Header = () => {
+  const { basket } = useSelector((store) => store.basket);
+  const totalAmount = basket.reduce((total, i) => total + i.amount, 0);
   return (
     <header className="shadow">
       <div className="container flex justify-between items-center">
@@ -20,7 +23,7 @@ const Header = () => {
             className="px-3 py-2 hover:bg-red-100 transition flex items-center rounded-full gap-2"
           >
             <ShoppingBasket />
-            <span>3</span>
+            <span>{totalAmount}</span>
           </Link>
         </div>
       </div>

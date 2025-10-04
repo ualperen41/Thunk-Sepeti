@@ -3,7 +3,7 @@ import ACTION_TYPES from "../actions/actionTypes";
 const initialState = {
   isLoading: true,
   error: null,
-  basket: [],
+  restaurants: [],
 };
 
 const restaurantReducer = (state = initialState, action) => {
