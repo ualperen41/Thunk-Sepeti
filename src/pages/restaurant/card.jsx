@@ -15,6 +15,7 @@ const Card = ({ product }) => {
       ? dispatch(updateItem(basketItem.id, basketItem.amount + 1))
       : dispatch(createItem(product));
   };
+
   return (
     <div className="grid grid-cols-[1fr_115px] gap-3 border shadow p-3 hover:bg-red-100 hover:scale-[1.02] cursor-pointer transition">
       <div>

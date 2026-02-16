@@ -1,16 +1,75 @@
-# React + Vite
+# Yemek-Sepeti-Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Basit bir Yemek Sepeti klonu — React + Vite + Redux + Tailwind ile hazırlanmış örnek uygulama.
 
-Currently, two official plugins are available:
+## Açıklama
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Bu proje, eğitim amaçlı geliştirilmiş bir yemek sipariş uygulaması klonudur. Uygulama restoranları, ürünleri ve sepete ekleme/çıkarma işlemlerini içerir.
 
-## React Compiler
+## Ekran Görüntüsü
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![](./thunksepeti.gif)
 
-## Expanding the ESLint configuration
+## Öne çıkan özellikler
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Restoran ve ürün listesi
+- Ürünleri sepete ekleme / çıkarma
+- Sipariş bilgisi sayfası
+- Basit global durum yönetimi için Redux kullanımı
+
+## Teknolojiler
+
+- React (Vite)
+- Redux
+- Tailwind CSS
+- json-server (örnek API için)
+
+## Kurulum
+
+Ön koşullar: Node.js ve npm yüklü olmalıdır.
+
+1. Bağımlılıkları yükleyin:
+
+```
+npm install
+```
+
+2. Sahte API sunucusunu başlatın (opsiyonel, proje kökünde `db.json` mevcut):
+
+```
+npx json-server --watch db.json --port 5000
+```
+
+3. Geliştirme sunucusunu başlatın:
+
+```
+npm run dev
+```
+
+Üretim derlemesi oluşturmak için:
+
+```
+npm run build
+npm run preview
+```
+
+## Proje yapısı (özet)
+
+- `src/` — uygulama kaynağı
+  - `api/` — API çağrıları
+  - `components/` — tekrar kullanılabilir bileşenler
+  - `pages/` — sayfa bileşenleri (`home`, `restaurant`, `cart`)
+  - `redux/` — `store.js`, `actions/`, `reducers/`
+
+## Notlar
+
+- `db.json` içindeki veriler örnek amaçlıdır; json-server ile kolayca kullanılabilir.
+- Tailwind ve Vite konfigürasyonları proje içinde hazırdır.
+
+## Lisans
+
+Bu proje örnek/ödev amaçlıdır. İsterseniz lisansı `MIT` olarak ayarlayabilirsiniz.
+
+---
+
+İlgili değişiklikleri commit / push yapmamı isterseniz söyleyin; yardımcı olayım.

@@ -446,20 +446,20 @@
   ],
   "cart": [
     {
-      "id": "1",
-      "title": "Izgara Somon",
-      "price": 45.99,
-      "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ttdQRLrjvoQteH2-Wlzj4f87DUmTVuEJmQ&s",
-      "restaurantId": "1",
-      "amount": 4
-    },
-    {
       "id": "3",
       "title": "Tavuk Kebabı",
       "price": 17.99,
       "photo": "https://i.lezzet.com.tr/images-xxlarge-recipe/tavuk-kebabi-971f9aac-58c0-4432-9ecd-46b549f0edb0.jpg",
       "restaurantId": "1",
-      "amount": 4
+      "amount": 3
+    },
+    {
+      "id": "310",
+      "title": "Köri Tavuk",
+      "price": 16.99,
+      "photo": "https://i.nefisyemektarifleri.com/2023/03/13/cok-lezzetli-korili-kremali-tavuk-tarifi-baska-tarif-aramayin-videolu-6.jpg",
+      "restaurantId": "1",
+      "amount": 2
     },
     {
       "id": "42",
@@ -467,6 +467,54 @@
       "price": 12.99,
       "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLbGjQUtzEDL82iId1PUW8Eq9B4dWKsNfjwQ&s",
       "restaurantId": "1",
+      "amount": 3
+    },
+    {
+      "id": "53",
+      "title": "Tavuk Kebabı",
+      "price": 17.99,
+      "photo": "https://i.lezzet.com.tr/images-xxlarge-recipe/tavuk-kebabi-971f9aac-58c0-4432-9ecd-46b549f0edb0.jpg",
+      "restaurantId": "3",
+      "amount": 1
+    },
+    {
+      "id": "4",
+      "title": "Çikolatalı Brownie",
+      "price": 8.99,
+      "photo": "https://picsum.photos/203",
+      "restaurantId": "3",
+      "amount": 1
+    },
+    {
+      "id": "42",
+      "title": "Adana Kebap",
+      "price": 12.99,
+      "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLbGjQUtzEDL82iId1PUW8Eq9B4dWKsNfjwQ&s",
+      "restaurantId": "1",
+      "amount": 1
+    },
+    {
+      "id": "3",
+      "title": "Tavuk Kebabı",
+      "price": 17.99,
+      "photo": "https://i.lezzet.com.tr/images-xxlarge-recipe/tavuk-kebabi-971f9aac-58c0-4432-9ecd-46b549f0edb0.jpg",
+      "restaurantId": "1",
+      "amount": 1
+    },
+    {
+      "id": "2",
+      "title": "Margarita Pizza",
+      "price": 12.99,
+      "photo": "https://picsum.photos/201",
+      "restaurantId": "2",
+      "amount": 1
+    },
+    {
+      "id": "111",
+      "title": "Mevsim Salata",
+      "price": 7.99,
+      "photo": "https://picsum.photos/212",
+      "restaurantId": "2",
       "amount": 1
     }
   ]
